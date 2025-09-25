@@ -1,39 +1,48 @@
-Guess My Number 🎲
+# Guess My Number 🎲
 
-A simple number guessing game built with HTML, CSS, and JavaScript. The player has to guess a random number between 1 and 20. The score decreases with each wrong guess, and the game tracks the highest score achieved.
+Welcome to **Guess My Number**, an interactive and engaging web game built with **HTML, CSS, and JavaScript**.  
+Try to guess the secret number between 1 and 20 before your score runs out, and see if you can beat your highscore!
 
-Features
+---
 
-Random number generation between 1 and 20
+## Features 🌟
 
-Real-time feedback for guesses ("Too high", "Too low", "Correct")
+- **Random Number Generation**: A new secret number each round.
+- **Instant Feedback**: Messages tell you if your guess is too high, too low, or correct.
+- **Score Tracking**: Your score decreases with every wrong guess.
+- **Highscore Memory**: Keep track of your best performance.
+- **Restart Anytime**: Play a new game without refreshing the page.
 
-Score decreases on each wrong attempt
+---
 
-Highscore tracking within the session
+## Tech Stack ⚙️
 
-Option to restart the game without reloading the page
+This project was built using:
 
-Tech Stack
+- **HTML5** – For structure
+- **CSS3** – For styling and layout
+- **JavaScript** – For game logic and interactivity
 
-HTML5 for structure
+---
 
-CSS3 for styling (retro pixel-style font with Press Start 2P)
+## How to Play 🎯
 
-Vanilla JavaScript for game logic and DOM manipulation
+1. Enter a number between **1 and 20** in the input box.
+2. Click **Check!** to submit your guess.
+3. Receive feedback: too high, too low, or correct.
+4. Track your **score** and aim to beat your **highscore**.
+5. Click **Again!** to reset the game and start a new round.
 
-How to Play
+---
 
-Enter a number between 1 and 20 in the input field.
+## Live Demo 🚀
 
-Click Check! to see if your guess matches the secret number.
+Play the game online here:  
+[Guess My Number](https://rishika945.github.io/guess-the-number/)
 
-Each wrong guess reduces your score.
+---
 
-If you guess correctly, the background changes to green, and your highscore is updated.
+## Why I Built This 🛠️
 
-Click Again! to restart the game.
-
-Why I Built This Project
-
-I created this project to strengthen my understanding of JavaScript fundamentals such as event handling, DOM manipulation, and conditional logic. It also helped me practice structuring small projects, separating concerns using HTML, CSS, and JS, and writing clean, reusable code.
+I built this project to strengthen my understanding of **JavaScript fundamentals**, including event handling and DOM manipulation.  
+It also helped me practice creating a clean and organized web project using HTML, CSS, and JavaScript.
